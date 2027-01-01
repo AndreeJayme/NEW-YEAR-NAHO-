@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d2c">
+<title>Feliz año nuevo, Nahomy ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient"></div><div class="stars" aria-hidden="true"></div>
+<header class="nav"><div class="mark">W<span>♡</span>N</div><div class="nav-note">un detalle para Nahomy</div></header>
+<main>
+<section class="hero">
+  <div class="eyebrow"><span></span> UNA NUEVA VUELTA AL SOL</div>
+  <div class="year">2027</div>
+  <h1>¡Feliz año<br><em>nuevo, Nahomy!</em></h1>
+  <p class="intro">Que este nuevo comienzo te regale motivos para sonreír, sueños que se cumplan y momentos que quieras guardar para siempre.</p>
+  <div class="ornament">✦　♡　✦</div>
+  <button class="main-button" id="openGift">Abrir obsequio <span>↗</span></button>
+  <div class="little-note">preparado con cariño, especialmente para ti</div>
+  <div class="floating-heart heart-a">♡</div><div class="floating-heart heart-b">✧</div>
+</section>
+
+<section class="password-section" id="giftSection">
+  <div class="section-label">UN ÚLTIMO DETALLE</div>
+  <h2>Hay algo más<br>esperándote…</h2>
+  <p>Cuando estés lista, ingresa la contraseña para descubrir tu sorpresa.</p>
+  <button class="unlock-button" id="passwordButton"><span class="lock">⌑</span> INGRESE CONTRASEÑA</button>
+  <div class="hint">Una pequeña llave para un regalo especial ♡</div>
+</section>
+</main>
+<footer>Con cariño, WII <span>♡</span> Nahomy · Año nuevo 2027</footer>
+
+<div class="modal-backdrop" id="messagesModal" aria-hidden="true">
+ <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <button class="close" id="closeModal" aria-label="Cerrar">×</button>
+  <div class="modal-kicker">UN MONTÓN DE BUENOS DESEOS</div>
+  <h2 id="modalTitle">79 personas te desean<br><em>un año maravilloso</em></h2>
+  <p class="modal-sub">Mira quiénes se unieron para mandarte cariño ♡</p>
+  <div class="people" id="peopleList"></div>
+  <div class="more-people">＋69 usuarios más</div>
+  <div class="comments-title">MENSAJITOS PARA TI <span>♡</span></div>
+  <div class="comments" id="commentsList"></div>
+  <button class="modal-done" id="doneModal">Qué bonito ♡</button>
+ </section>
+</div>
+
+<div class="modal-backdrop" id="passwordModal" aria-hidden="true">
+ <section class="password-modal" role="dialog" aria-modal="true" aria-labelledby="passwordTitle">
+  <button class="close" id="closePassword" aria-label="Cerrar">×</button>
+  <div class="key-icon">✧</div>
+  <div class="modal-kicker">REGALO RESERVADO PARA TI</div>
+  <h2 id="passwordTitle">Una contraseña<br>para abrir la sorpresa</h2>
+  <p>Escribe la clave que acompaña este detalle.</p>
+  <form id="passwordForm">
+   <input id="passwordInput" type="password" placeholder="Tu contraseña..." autocomplete="off" aria-label="Contraseña">
+   <button class="modal-done" type="submit">Desbloquear regalo ♡</button>
+   <div class="error" id="passwordError" role="alert"></div>
+  </form>
+ </section>
+</div>
+
+<div class="modal-backdrop" id="codesModal" aria-hidden="true">
+ <section class="codes-modal" role="dialog" aria-modal="true" aria-labelledby="codesTitle">
+  <button class="close" id="closeCodes" aria-label="Cerrar">×</button>
+  <div class="success-mark">♡</div>
+  <div class="modal-kicker">¡SORPRESA DESBLOQUEADA!</div>
+  <h2 id="codesTitle">Dos regalitos<br><em>para ti, Nahomy</em></h2>
+  <p class="codes-intro">Espero que disfrutes mucho este pequeño obsequio. ¡Feliz año nuevo!</p>
+  <div class="code-card"><div class="code-value">ROBLOX · S/ 20</div><strong id="code20">RIMVHURXR3DJ43BH47</strong><button class="copy-button" data-copy="code20">Copiar código</button></div>
+  <div class="code-card"><div class="code-value">ROBLOX · S/ 10</div><strong id="code10">RIKBE89RNJDWHTYNYD</strong><button class="copy-button" data-copy="code10">Copiar código</button></div>
+  <div class="codes-foot">Que este año esté lleno de cosas bonitas para ti. ♡</div>
+ </section>
+</div>
+<script src="script.js"></script>
+</body></html>
